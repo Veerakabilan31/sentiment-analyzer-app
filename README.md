@@ -1,6 +1,6 @@
 # Sentiment Analyzer (Live App)
 
-**[Try the live app] https://veera-sentiment-analyzer.streamlit.app/**
+**[Try the live app](https://veera-sentiment-analyzer.streamlit.app/)**
 
 Classifies text as positive or negative using a pretrained DistilBERT model from Hugging Face, served with Streamlit.
 
